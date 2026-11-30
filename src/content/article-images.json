@@ -390,5 +390,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1776690329274-674493ca9ce1",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-11-27"
+  },
+  "missing-ai-traffic-ga4": {
+    "src": "https://images.unsplash.com/photo-1765233172513-eac2b4be968a?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "Railway tracks branching and crossing beneath overhead electrical wires",
+    "altTranslations": {
+      "es": "Vías de tren que se bifurcan y cruzan bajo cables eléctricos aéreos",
+      "tr": "Havai elektrik hatlarının altında ayrılan ve kesişen demiryolu rayları"
+    },
+    "unsplashId": "Ql9tg8sIddo",
+    "sourceUrl": "https://unsplash.com/photos/complex-train-track-junction-with-overhead-wires-Ql9tg8sIddo",
+    "photographer": "iridial",
+    "imageUrl": "https://images.unsplash.com/photo-1765233172513-eac2b4be968a",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-11-30"
   }
 }

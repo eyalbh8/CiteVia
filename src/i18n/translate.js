@@ -1,3 +1,7 @@
+import {
+  missingAiTrafficTranslations,
+  missingAiTrafficFragments,
+} from '../content/missing-ai-traffic-ga4.js';
 import { videoSeoTranslations, videoSeoFragments } from '../content/video-seo-ai-search.js';
 import {
   websiteMigrationTranslations,
@@ -100,6 +104,7 @@ const translationsByLanguage = {
     ...aiSeoAuditTranslations.es,
     ...websiteMigrationTranslations.es,
     ...videoSeoTranslations.es,
+    ...missingAiTrafficTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -129,6 +134,7 @@ const translationsByLanguage = {
     ...aiSeoAuditTranslations.tr,
     ...websiteMigrationTranslations.tr,
     ...videoSeoTranslations.tr,
+    ...missingAiTrafficTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -153,6 +159,7 @@ const articleFragments = {
     ...aiSeoAuditFragments.es,
     ...websiteMigrationFragments.es,
     ...videoSeoFragments.es,
+    ...missingAiTrafficFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -173,6 +180,7 @@ const articleFragments = {
     ...aiSeoAuditFragments.tr,
     ...websiteMigrationFragments.tr,
     ...videoSeoFragments.tr,
+    ...missingAiTrafficFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(

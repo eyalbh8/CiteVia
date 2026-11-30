@@ -1,3 +1,7 @@
+import {
+  missingAiTraffic,
+  missingAiTrafficTranslations,
+} from '../src/content/missing-ai-traffic-ga4.js';
 import { videoSeo, videoSeoTranslations } from '../src/content/video-seo-ai-search.js';
 import {
   websiteMigration,
@@ -73,6 +77,7 @@ test('article copy registers complete paragraphs, link anchors and surrounding n
 });
 
 for (const [article, articleTranslations] of [
+  [missingAiTraffic, missingAiTrafficTranslations],
   [videoSeo, videoSeoTranslations],
   [websiteMigration, websiteMigrationTranslations],
   [aiSeoAudit, aiSeoAuditTranslations],
