@@ -404,5 +404,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1765233172513-eac2b4be968a",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-11-30"
+  },
+  "pages-with-no-clicks": {
+    "src": "https://images.unsplash.com/photo-1680124744740-7492b967c028?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "Hands using pruning shears to trim a rose stem among green leaves",
+    "altTranslations": {
+      "es": "Unas manos usan tijeras de podar para cortar un tallo de rosal entre hojas verdes",
+      "tr": "Yeşil yapraklar arasında bir gül sapını budama makasıyla kesen eller"
+    },
+    "unsplashId": "aHda3iqMXbk",
+    "sourceUrl": "https://unsplash.com/photos/a-person-cutting-a-plant-with-a-pair-of-scissors-aHda3iqMXbk",
+    "photographer": "Margarita Shtyfura",
+    "imageUrl": "https://images.unsplash.com/photo-1680124744740-7492b967c028",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-12-02"
   }
 }

@@ -1,4 +1,8 @@
 import {
+  pagesWithNoClicks,
+  pagesWithNoClicksTranslations,
+} from '../src/content/pages-with-no-clicks.js';
+import {
   missingAiTraffic,
   missingAiTrafficTranslations,
 } from '../src/content/missing-ai-traffic-ga4.js';
@@ -77,6 +81,7 @@ test('article copy registers complete paragraphs, link anchors and surrounding n
 });
 
 for (const [article, articleTranslations] of [
+  [pagesWithNoClicks, pagesWithNoClicksTranslations],
   [missingAiTraffic, missingAiTrafficTranslations],
   [videoSeo, videoSeoTranslations],
   [websiteMigration, websiteMigrationTranslations],

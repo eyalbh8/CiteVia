@@ -1,4 +1,8 @@
 import {
+  pagesWithNoClicksTranslations,
+  pagesWithNoClicksFragments,
+} from '../content/pages-with-no-clicks.js';
+import {
   missingAiTrafficTranslations,
   missingAiTrafficFragments,
 } from '../content/missing-ai-traffic-ga4.js';
@@ -105,6 +109,7 @@ const translationsByLanguage = {
     ...websiteMigrationTranslations.es,
     ...videoSeoTranslations.es,
     ...missingAiTrafficTranslations.es,
+    ...pagesWithNoClicksTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -135,6 +140,7 @@ const translationsByLanguage = {
     ...websiteMigrationTranslations.tr,
     ...videoSeoTranslations.tr,
     ...missingAiTrafficTranslations.tr,
+    ...pagesWithNoClicksTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -160,6 +166,7 @@ const articleFragments = {
     ...websiteMigrationFragments.es,
     ...videoSeoFragments.es,
     ...missingAiTrafficFragments.es,
+    ...pagesWithNoClicksFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -181,6 +188,7 @@ const articleFragments = {
     ...websiteMigrationFragments.tr,
     ...videoSeoFragments.tr,
     ...missingAiTrafficFragments.tr,
+    ...pagesWithNoClicksFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(

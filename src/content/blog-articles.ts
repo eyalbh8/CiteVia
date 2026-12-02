@@ -1,3 +1,4 @@
+import { pagesWithNoClicks } from './pages-with-no-clicks.js';
 import { missingAiTraffic } from './missing-ai-traffic-ga4.js';
 import { videoSeo } from './video-seo-ai-search.js';
 import { websiteMigration } from './website-migration-ai-search.js';
@@ -20,6 +21,7 @@ import { multilingualSeo } from './multilingual-seo.js';
 import { faqSchemaAiSearch } from './faq-schema-ai-search.js';
 
 export const newArticles: Article[] = [
+  pagesWithNoClicks,
   missingAiTraffic,
   videoSeo,
   websiteMigration,
