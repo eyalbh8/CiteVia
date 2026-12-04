@@ -1,4 +1,8 @@
 import {
+  surveyMethodologyTranslations,
+  surveyMethodologyFragments,
+} from '../content/survey-methodology-ai-search.js';
+import {
   pagesWithNoClicksTranslations,
   pagesWithNoClicksFragments,
 } from '../content/pages-with-no-clicks.js';
@@ -110,6 +114,7 @@ const translationsByLanguage = {
     ...videoSeoTranslations.es,
     ...missingAiTrafficTranslations.es,
     ...pagesWithNoClicksTranslations.es,
+    ...surveyMethodologyTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -141,6 +146,7 @@ const translationsByLanguage = {
     ...videoSeoTranslations.tr,
     ...missingAiTrafficTranslations.tr,
     ...pagesWithNoClicksTranslations.tr,
+    ...surveyMethodologyTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -167,6 +173,7 @@ const articleFragments = {
     ...videoSeoFragments.es,
     ...missingAiTrafficFragments.es,
     ...pagesWithNoClicksFragments.es,
+    ...surveyMethodologyFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -189,6 +196,7 @@ const articleFragments = {
     ...videoSeoFragments.tr,
     ...missingAiTrafficFragments.tr,
     ...pagesWithNoClicksFragments.tr,
+    ...surveyMethodologyFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(

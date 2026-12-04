@@ -1,4 +1,8 @@
 import {
+  surveyMethodology,
+  surveyMethodologyTranslations,
+} from '../src/content/survey-methodology-ai-search.js';
+import {
   pagesWithNoClicks,
   pagesWithNoClicksTranslations,
 } from '../src/content/pages-with-no-clicks.js';
@@ -81,6 +85,7 @@ test('article copy registers complete paragraphs, link anchors and surrounding n
 });
 
 for (const [article, articleTranslations] of [
+  [surveyMethodology, surveyMethodologyTranslations],
   [pagesWithNoClicks, pagesWithNoClicksTranslations],
   [missingAiTraffic, missingAiTrafficTranslations],
   [videoSeo, videoSeoTranslations],

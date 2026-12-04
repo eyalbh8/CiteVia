@@ -418,5 +418,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1680124744740-7492b967c028",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-12-02"
+  },
+  "survey-methodology-ai-search": {
+    "src": "https://images.unsplash.com/photo-1680602239834-092e38d8bad6?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "A man looking at his phone beside a glass bus shelter",
+    "altTranslations": {
+      "es": "Un hombre mira su teléfono junto a una marquesina de autobús de cristal",
+      "tr": "Camlı bir otobüs durağının yanında telefonuna bakan bir adam"
+    },
+    "unsplashId": "6DcjlTGHDyo",
+    "sourceUrl": "https://unsplash.com/photos/a-man-standing-in-front-of-a-bus-stop-looking-at-his-cell-phone-6DcjlTGHDyo",
+    "photographer": "Corey Martin / ODISSEI",
+    "imageUrl": "https://images.unsplash.com/photo-1680602239834-092e38d8bad6",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-12-04"
   }
 }
