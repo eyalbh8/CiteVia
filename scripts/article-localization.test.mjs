@@ -1,3 +1,4 @@
+import { geoPlaybook, geoPlaybookTranslations } from '../src/content/30-day-geo-playbook.js';
 import { redditAiSearch, redditAiSearchTranslations } from '../src/content/reddit-ai-search.js';
 import {
   surveyMethodology,
@@ -86,6 +87,7 @@ test('article copy registers complete paragraphs, link anchors and surrounding n
 });
 
 for (const [article, articleTranslations] of [
+  [geoPlaybook, geoPlaybookTranslations],
   [redditAiSearch, redditAiSearchTranslations],
   [surveyMethodology, surveyMethodologyTranslations],
   [pagesWithNoClicks, pagesWithNoClicksTranslations],

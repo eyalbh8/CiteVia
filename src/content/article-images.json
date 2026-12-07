@@ -446,5 +446,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1523582407565-efee5cf4a353",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-12-07"
+  },
+  "30-day-geo-playbook": {
+    "src": "https://images.unsplash.com/photo-1768219565623-501f93ae384b?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "A laptop, notebook, and cup of coffee on a desk",
+    "altTranslations": {
+      "es": "Un portátil, un cuaderno y una taza de café sobre un escritorio",
+      "tr": "Bir masanın üzerinde dizüstü bilgisayar, defter ve bir fincan kahve"
+    },
+    "unsplashId": "srrvlsaB2P4",
+    "sourceUrl": "https://unsplash.com/photos/laptop-notebook-and-coffee-on-a-desk-srrvlsaB2P4",
+    "photographer": "Lau Clrd",
+    "imageUrl": "https://images.unsplash.com/photo-1768219565623-501f93ae384b",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-12-07"
   }
 }

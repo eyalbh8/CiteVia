@@ -1,3 +1,4 @@
+import { geoPlaybookTranslations, geoPlaybookFragments } from '../content/30-day-geo-playbook.js';
 import {
   redditAiSearchTranslations,
   redditAiSearchFragments,
@@ -120,6 +121,7 @@ const translationsByLanguage = {
     ...pagesWithNoClicksTranslations.es,
     ...surveyMethodologyTranslations.es,
     ...redditAiSearchTranslations.es,
+    ...geoPlaybookTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -153,6 +155,7 @@ const translationsByLanguage = {
     ...pagesWithNoClicksTranslations.tr,
     ...surveyMethodologyTranslations.tr,
     ...redditAiSearchTranslations.tr,
+    ...geoPlaybookTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -181,6 +184,7 @@ const articleFragments = {
     ...pagesWithNoClicksFragments.es,
     ...surveyMethodologyFragments.es,
     ...redditAiSearchFragments.es,
+    ...geoPlaybookFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -205,6 +209,7 @@ const articleFragments = {
     ...pagesWithNoClicksFragments.tr,
     ...surveyMethodologyFragments.tr,
     ...redditAiSearchFragments.tr,
+    ...geoPlaybookFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(
