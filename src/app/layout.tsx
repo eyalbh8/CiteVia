@@ -25,9 +25,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
-    other: process.env.BING_SITE_VERIFICATION
-      ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION }
-      : undefined,
+    other: {
+      'msvalidate.01': process.env.BING_SITE_VERIFICATION || '77A41A31D53F14AB4A3CB777AC26AFC6',
+    },
   },
   icons: { icon: '/icon', apple: '/apple-icon' },
 };
