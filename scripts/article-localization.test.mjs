@@ -1,3 +1,4 @@
+import { redditAiSearch, redditAiSearchTranslations } from '../src/content/reddit-ai-search.js';
 import {
   surveyMethodology,
   surveyMethodologyTranslations,
@@ -85,6 +86,7 @@ test('article copy registers complete paragraphs, link anchors and surrounding n
 });
 
 for (const [article, articleTranslations] of [
+  [redditAiSearch, redditAiSearchTranslations],
   [surveyMethodology, surveyMethodologyTranslations],
   [pagesWithNoClicks, pagesWithNoClicksTranslations],
   [missingAiTraffic, missingAiTrafficTranslations],

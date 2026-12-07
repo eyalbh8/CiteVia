@@ -1,3 +1,4 @@
+import { redditAiSearch } from './reddit-ai-search.js';
 import { surveyMethodology } from './survey-methodology-ai-search.js';
 import { pagesWithNoClicks } from './pages-with-no-clicks.js';
 import { missingAiTraffic } from './missing-ai-traffic-ga4.js';
@@ -22,6 +23,7 @@ import { multilingualSeo } from './multilingual-seo.js';
 import { faqSchemaAiSearch } from './faq-schema-ai-search.js';
 
 export const newArticles: Article[] = [
+  redditAiSearch,
   surveyMethodology,
   pagesWithNoClicks,
   missingAiTraffic,

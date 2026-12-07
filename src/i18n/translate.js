@@ -1,4 +1,8 @@
 import {
+  redditAiSearchTranslations,
+  redditAiSearchFragments,
+} from '../content/reddit-ai-search.js';
+import {
   surveyMethodologyTranslations,
   surveyMethodologyFragments,
 } from '../content/survey-methodology-ai-search.js';
@@ -115,6 +119,7 @@ const translationsByLanguage = {
     ...missingAiTrafficTranslations.es,
     ...pagesWithNoClicksTranslations.es,
     ...surveyMethodologyTranslations.es,
+    ...redditAiSearchTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -147,6 +152,7 @@ const translationsByLanguage = {
     ...missingAiTrafficTranslations.tr,
     ...pagesWithNoClicksTranslations.tr,
     ...surveyMethodologyTranslations.tr,
+    ...redditAiSearchTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -174,6 +180,7 @@ const articleFragments = {
     ...missingAiTrafficFragments.es,
     ...pagesWithNoClicksFragments.es,
     ...surveyMethodologyFragments.es,
+    ...redditAiSearchFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -197,6 +204,7 @@ const articleFragments = {
     ...missingAiTrafficFragments.tr,
     ...pagesWithNoClicksFragments.tr,
     ...surveyMethodologyFragments.tr,
+    ...redditAiSearchFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(

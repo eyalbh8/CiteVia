@@ -432,5 +432,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1680602239834-092e38d8bad6",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-12-04"
+  },
+  "reddit-ai-search": {
+    "src": "https://images.unsplash.com/photo-1523582407565-efee5cf4a353?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "People seated in a circle listening to a speaker holding papers",
+    "altTranslations": {
+      "es": "Personas sentadas en círculo escuchan a un hombre que sostiene unos papeles",
+      "tr": "Daire şeklinde oturan insanlar, elinde kâğıt tutan bir konuşmacıyı dinliyor"
+    },
+    "unsplashId": "E0ylfF52C6M",
+    "sourceUrl": "https://unsplash.com/photos/group-of-people-having-a-conversation-in-a-circle-E0ylfF52C6M",
+    "photographer": "MD Duran",
+    "imageUrl": "https://images.unsplash.com/photo-1523582407565-efee5cf4a353",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-12-07"
   }
 }
