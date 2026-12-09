@@ -1,3 +1,7 @@
+import {
+  paidListicleTranslations,
+  paidListicleFragments,
+} from '../content/paid-listicle-placements.js';
 import { geoPlaybookTranslations, geoPlaybookFragments } from '../content/30-day-geo-playbook.js';
 import {
   redditAiSearchTranslations,
@@ -122,6 +126,7 @@ const translationsByLanguage = {
     ...surveyMethodologyTranslations.es,
     ...redditAiSearchTranslations.es,
     ...geoPlaybookTranslations.es,
+    ...paidListicleTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -156,6 +161,7 @@ const translationsByLanguage = {
     ...surveyMethodologyTranslations.tr,
     ...redditAiSearchTranslations.tr,
     ...geoPlaybookTranslations.tr,
+    ...paidListicleTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -185,6 +191,7 @@ const articleFragments = {
     ...surveyMethodologyFragments.es,
     ...redditAiSearchFragments.es,
     ...geoPlaybookFragments.es,
+    ...paidListicleFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -210,6 +217,7 @@ const articleFragments = {
     ...surveyMethodologyFragments.tr,
     ...redditAiSearchFragments.tr,
     ...geoPlaybookFragments.tr,
+    ...paidListicleFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(

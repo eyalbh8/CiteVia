@@ -460,5 +460,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1768219565623-501f93ae384b",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-12-07"
+  },
+  "paid-listicle-placements": {
+    "src": "https://images.unsplash.com/photo-1781706422483-35109962fed9?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "Three illuminated advertising panels beside a wet road at night",
+    "altTranslations": {
+      "es": "Tres paneles publicitarios iluminados junto a una calzada mojada de noche",
+      "tr": "Gece ıslak bir yolun yanında üç aydınlatılmış reklam panosu"
+    },
+    "unsplashId": "9qi9OcJt-gk",
+    "sourceUrl": "https://unsplash.com/photos/three-illuminated-billboards-on-a-wet-street-at-night-9qi9OcJt-gk",
+    "photographer": "Vladimir Wang",
+    "imageUrl": "https://images.unsplash.com/photo-1781706422483-35109962fed9",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-12-09"
   }
 }
