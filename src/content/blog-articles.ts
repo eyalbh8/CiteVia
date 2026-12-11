@@ -1,3 +1,4 @@
+import { aiInternalLinking } from './ai-internal-linking.js';
 import { paidListiclePlacements } from './paid-listicle-placements.js';
 import { geoPlaybook } from './30-day-geo-playbook.js';
 import { redditAiSearch } from './reddit-ai-search.js';
@@ -25,6 +26,7 @@ import { multilingualSeo } from './multilingual-seo.js';
 import { faqSchemaAiSearch } from './faq-schema-ai-search.js';
 
 export const newArticles: Article[] = [
+  aiInternalLinking,
   paidListiclePlacements,
   geoPlaybook,
   redditAiSearch,

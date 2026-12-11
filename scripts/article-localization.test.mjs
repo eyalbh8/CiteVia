@@ -1,4 +1,8 @@
 import {
+  aiInternalLinking,
+  internalLinkingTranslations,
+} from '../src/content/ai-internal-linking.js';
+import {
   paidListiclePlacements,
   paidListicleTranslations,
 } from '../src/content/paid-listicle-placements.js';
@@ -92,6 +96,7 @@ test('article copy registers complete paragraphs, link anchors and surrounding n
 
 for (const [article, articleTranslations] of [
   [paidListiclePlacements, paidListicleTranslations],
+  [aiInternalLinking, internalLinkingTranslations],
   [geoPlaybook, geoPlaybookTranslations],
   [redditAiSearch, redditAiSearchTranslations],
   [surveyMethodology, surveyMethodologyTranslations],

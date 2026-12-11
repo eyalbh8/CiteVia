@@ -1,4 +1,8 @@
 import {
+  internalLinkingTranslations,
+  internalLinkingFragments,
+} from '../content/ai-internal-linking.js';
+import {
   paidListicleTranslations,
   paidListicleFragments,
 } from '../content/paid-listicle-placements.js';
@@ -127,6 +131,7 @@ const translationsByLanguage = {
     ...redditAiSearchTranslations.es,
     ...geoPlaybookTranslations.es,
     ...paidListicleTranslations.es,
+    ...internalLinkingTranslations.es,
     ...partnerTranslations.es,
     ...imageTranslations('es'),
   },
@@ -162,6 +167,7 @@ const translationsByLanguage = {
     ...redditAiSearchTranslations.tr,
     ...geoPlaybookTranslations.tr,
     ...paidListicleTranslations.tr,
+    ...internalLinkingTranslations.tr,
     ...partnerTranslations.tr,
     ...imageTranslations('tr'),
   },
@@ -192,6 +198,7 @@ const articleFragments = {
     ...redditAiSearchFragments.es,
     ...geoPlaybookFragments.es,
     ...paidListicleFragments.es,
+    ...internalLinkingFragments.es,
   },
   tr: {
     ...aiCrawlerFragments.tr,
@@ -218,6 +225,7 @@ const articleFragments = {
     ...redditAiSearchFragments.tr,
     ...geoPlaybookFragments.tr,
     ...paidListicleFragments.tr,
+    ...internalLinkingFragments.tr,
   },
 };
 const normalizedTranslationsByLanguage = Object.fromEntries(

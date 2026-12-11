@@ -474,5 +474,19 @@
     "imageUrl": "https://images.unsplash.com/photo-1781706422483-35109962fed9",
     "license": "https://unsplash.com/license",
     "sourceCheckedAt": "2026-12-09"
+  },
+  "ai-internal-linking": {
+    "src": "https://images.unsplash.com/photo-1788317329497-f146b02a2fda?fit=crop&w=1600&q=85&fm=jpg",
+    "alt": "A person crossing a metal footbridge between buildings beneath a blue sky",
+    "altTranslations": {
+      "es": "Una persona cruza una pasarela metálica entre edificios bajo un cielo azul",
+      "tr": "Mavi gökyüzünün altında binalar arasındaki metal yaya köprüsünden geçen bir kişi"
+    },
+    "unsplashId": "ZfvIm_jUCxc",
+    "sourceUrl": "https://unsplash.com/photos/pedestrian-bridge-connecting-modern-buildings-ZfvIm_jUCxc",
+    "photographer": "Weijia Di",
+    "imageUrl": "https://images.unsplash.com/photo-1788317329497-f146b02a2fda",
+    "license": "https://unsplash.com/license",
+    "sourceCheckedAt": "2026-12-11"
   }
 }
